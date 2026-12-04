@@ -1,9 +1,9 @@
 # Registro di avanzamento
 
-- **Capitolo corrente** · 01 — Matematica e Deep Learning, da avviare.
-- **Prossima sessione** · [Settimana 01](01-matematica-deep-learning/README.md#settimana-01), scalari, vettori, matrici, tensori e dimensioni dei prodotti.
+- **Capitolo corrente** · 01 — Matematica e Deep Learning, esercizi e verifiche da svolgere.
+- **Prossima sessione** · [Settimana 01](01-matematica-deep-learning/lezioni/01-fondamenti-matematici.md), scalari, vettori, matrici, tensori e dimensioni dei prodotti. Primo esercizio · [1A](01-matematica-deep-learning/esercizi.md#settimana-01).
 - **Progetti** · [Indice e stato](../README.md#projects).
-- **Ultimo aggiornamento** · 2026-12-04, organizzazione per capitoli e definizione delle verifiche.
+- **Ultimo aggiornamento** · 2026-12-04, lezioni e prove del Capitolo 01.
 
 | Sett. | Argomento | Teoria | Lab | Verifica | Orale EN | Livello | Evidenze |
 | --- | --- | --- | --- | --- | --- | --- | --- |

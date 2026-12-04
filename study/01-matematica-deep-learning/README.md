@@ -1,15 +1,17 @@
 # Capitolo 01 · Matematica e Deep Learning
 
-[Roadmap](../README.md) · [Registro](../progress.md) · [Test di verifica](tests.md) · [Domande da colloquio](interview.md)
+[Roadmap](../README.md) · [Registro](../progress.md) · [Esercizi per livello](esercizi.md) · [Test di verifica](tests.md) · [Domande da colloquio](interview.md)
 
-| Settimana | Argomento | Verifica |
-| --- | --- | --- |
-| 01 | [Fondamenti matematici](#settimana-01) | [Test 01](tests.md#test-01) |
-| 02 | [MLP e backpropagation](#settimana-02) | [Test 02](tests.md#test-02) |
-| 03 | [Training e ottimizzazione](#settimana-03) | [Test 03](tests.md#test-03) |
-| 04 | [CNN, RNN e sequenze](#settimana-04) | [Test 04](tests.md#test-04) |
+Ogni lezione distingue **conoscenze di base** da **conoscenze avanzate**. Nella parte di base trovi le nozioni da spiegare e applicare a mano. In quella avanzata trovi derivazioni, vincoli numerici e scelte da difendere in un colloquio o verificare in un laboratorio.
 
-Per la prima sessione, parti da scalari, vettori, matrici e tensori. Annota le dimensioni in un prodotto matrice–vettore e in un prodotto matrice–matrice, poi verifica a mano un esempio 2×3 per 3×1. Usa la [scheda di studio](../templates/study-note.md) per registrare passaggi, dubbi e autovalutazione.
+| Settimana | Lezione | Esercizi | Verifica |
+| --- | --- | --- | --- |
+| 01 | [Fondamenti matematici](lezioni/01-fondamenti-matematici.md) | [1A–1D](esercizi.md#settimana-01) | [Test 01](tests.md#test-01) |
+| 02 | [MLP e backpropagation](lezioni/02-mlp-backpropagation.md) | [2A–2D](esercizi.md#settimana-02) | [Test 02](tests.md#test-02) |
+| 03 | [Training e ottimizzazione](lezioni/03-training-ottimizzazione.md) | [3A–3D](esercizi.md#settimana-03) | [Test 03](tests.md#test-03) |
+| 04 | [CNN, RNN e sequenze](lezioni/04-cnn-rnn-sequenze.md) | [4A–4D](esercizi.md#settimana-04) | [Test 04](tests.md#test-04) |
+
+Per la prima sessione, parti da scalari, vettori, matrici e tensori. Svolgi gli [esercizi di base 1A e 1B](esercizi.md#settimana-01), poi prova gli [autotest Python](laboratorio-01/README.md). Usa la [scheda di studio](../templates/study-note.md) per registrare passaggi, dubbi ed esiti.
 
 <a name="settimana-01"></a>
 
