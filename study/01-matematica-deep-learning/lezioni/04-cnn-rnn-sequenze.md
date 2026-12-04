@@ -2,6 +2,11 @@
 
 [Capitolo](../README.md) · [Test 04](../tests.md#test-04) · [Scheda di esercizi](../esercizi.md#settimana-04)
 
+## Video da guardare
+
+- **Base · CNN** · Segui il movimento del filtro e il pooling. Metti in pausa quando cambiano stride o padding e prevedi la forma risultante prima di passare a **4A**. [MIT 6.S191, Convolutional Neural Networks (EN)](https://www.youtube.com/watch?v=pqIcoskUuWs)
+- **Approfondimento · RNN, LSTM e attention** · Parti dal passaggio sullo stato ricorrente, poi osserva come i gate modificano il flusso di informazione. Riprendi **4B–4D** per misurare i gradienti e ragionare sulla maschera di attention. [MIT 6.S191, Recurrent Neural Networks, Transformers, and Attention (EN)](https://www.youtube.com/watch?v=GvezxUdLrEk)
+
 ## Conoscenze di base
 
 ### 1. CNN, kernel e dimensioni

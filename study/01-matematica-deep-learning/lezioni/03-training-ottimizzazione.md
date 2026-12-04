@@ -2,6 +2,11 @@
 
 [Capitolo](../README.md) · [Test 03](../tests.md#test-03) · [Scheda di esercizi](../esercizi.md#settimana-03)
 
+## Video da guardare
+
+- **Base · Inizializzazione e BatchNorm** · Segui gli esempi sulla distribuzione delle attivazioni lungo i layer. Prima di **3D**, scrivi quale misura useresti per confrontare due inizializzazioni. [Stanford CS231n, Training Neural Networks I (EN)](https://www.youtube.com/watch?v=wEoyxE0GP2M)
+- **Approfondimento · Update rules** · Concentrati sulla parte iniziale dedicata alle regole di aggiornamento. Annota quale stato mantiene ciascun optimizer, quindi svolgi **3A** e usa **3C** per confrontarne gli effetti. Per il passaggio da Adam ad AdamW usa la sezione 5 della lezione. [Stanford CS231n, Training Neural Networks II (EN)](https://www.youtube.com/watch?v=_JB0AO7QxSA)
+
 ## Conoscenze di base
 
 ### 1. Anatomia di un passo di training

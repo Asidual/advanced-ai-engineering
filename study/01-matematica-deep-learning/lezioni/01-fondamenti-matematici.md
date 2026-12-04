@@ -2,6 +2,12 @@
 
 [Capitolo](../README.md) · [Test 01](../tests.md#test-01) · [Scheda di esercizi](../esercizi.md#settimana-01)
 
+## Video da guardare
+
+- **Base · Matrici** · Osserva dove vanno i vettori della base e come le colonne della matrice descrivono la trasformazione. Poi svolgi **1A** scrivendo le forme prima dei conti. [3Blue1Brown, Linear transformations and matrices (EN)](https://www.3blue1brown.com/lessons/linear-transformations/)
+- **Approfondimento · SVD** · Segui il ruolo dei vettori singolari destri e sinistri e collega i valori singolari all’errore di approssimazione nell’esercizio **1C**. [MIT OpenCourseWare, Gilbert Strang, Singular value decomposition (EN)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/)
+- **Approfondimento · Cross-entropy** · Segui come varia la penalità quando scende la probabilità della classe vera. Poi riprendi **1D** per derivare il gradiente sui logits. [StatQuest, Neural Networks Part 6: Cross Entropy (EN)](https://www.youtube.com/watch?v=6ArSys5qHAU)
+
 ## Conoscenze di base
 
 ### 1. Scalare, vettore, matrice e tensore

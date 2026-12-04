@@ -2,6 +2,11 @@
 
 [Capitolo](../README.md) · [Test 02](../tests.md#test-02) · [Scheda di esercizi](../esercizi.md#settimana-02)
 
+## Video da guardare
+
+- **Base · Chain rule** · Segui il calcolo di una derivata rispetto a un singolo peso e annota da quali percorsi può arrivare il gradiente. Applica la stessa idea al grafo dell’esercizio **2B**. [3Blue1Brown, Backpropagation calculus (EN)](https://www.3blue1brown.com/lessons/backpropagation-calculus/)
+- **Approfondimento · Autodiff da zero** · Nel video lungo concentrati sui capitoli dedicati al backward manuale e all’ordinamento topologico del grafo. Poi usa **2C–2D** per passare dal caso scalare al confronto tra tensori NumPy e PyTorch. [Andrej Karpathy, Building micrograd (EN)](https://www.youtube.com/watch?v=VMj-3S1tku0)
+
 ## Conoscenze di base
 
 ### 1. Perceptron, neurone e strato affine
