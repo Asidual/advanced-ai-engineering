@@ -1,12 +1,16 @@
-# 08 — Technical Interview Preparation
+# Capitolo 08 · Technical Interview Preparation
 
-[Torna alla roadmap](README.md) · [Avanzamento](progress.md)
+[Roadmap](../README.md) · [Registro](../progress.md) · [Test di verifica](tests.md) · [Domande da colloquio](interview.md)
+
+| Settimana | Argomento | Verifica |
+| --- | --- | --- |
+| 24 | [Simulazioni complete](#settimana-24) | [Test 24](tests.md#test-24) |
 
 <a name="settimana-24"></a>
 
 ## Settimana 24 — Simulazioni complete
 
-**Studia**
+**Argomenti**
 
 Deep learning theory, live coding, ML/AI system design, performance engineering, behavioral interview, negoziazione B2B.
 
@@ -18,11 +22,16 @@ Esegui due mock interview da 60 minuti in inglese; prepara tre case study e una 
 
 Design a low-latency multi-tenant LLM serving platform.
 
-**Materiali di riferimento**
+**Fonti essenziali**
 
 - [Machine Learning System Design – risorse](https://github.com/chiphuyen/machine-learning-systems-design)
+
+**Approfondimenti**
+
 - [System Design Primer](https://github.com/donnemartin/system-design-primer)
 - [LeetCode – practice](https://leetcode.com/problemset/)
+
+[Apri il test della settimana 24](tests.md#test-24).
 
 ## Deliverable e verifica
 

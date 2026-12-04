@@ -16,4 +16,4 @@ A reproducible ASR–LLM–TTS demo, per-stage traces, TTFA at p50 and p95, WER,
 - [ ] Implement the minimal reproducible path and validate behavior.
 - [ ] Run the evaluation, save configurations and raw evidence, and write up the trade-offs.
 
-Use the [study module](../../study/07-real-time-voice-ai.md) to plan the lab and the [case study template](../case-study-template.md) to document the results.
+Use the [study module](../../study/07-real-time-voice-ai/README.md) to plan the lab and the [case study template](../case-study-template.md) to document the results.

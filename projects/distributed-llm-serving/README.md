@@ -16,4 +16,4 @@ A containerized API, bounded concurrency or queuing, load-test results, tracing,
 - [ ] Implement the minimal reproducible path and validate behavior.
 - [ ] Run the evaluation, save configurations and raw evidence, and write up the trade-offs.
 
-Use the [study module](../../study/05-sistemi-distribuiti-mlops.md) to plan the lab and the [case study template](../case-study-template.md) to document the results.
+Use the [study module](../../study/05-sistemi-distribuiti-mlops/README.md) to plan the lab and the [case study template](../case-study-template.md) to document the results.

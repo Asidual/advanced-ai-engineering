@@ -16,4 +16,4 @@ A tokenizer, causal decoder, training loop, validation perplexity, masking tests
 - [ ] Implement the minimal reproducible path and validate behavior.
 - [ ] Run the evaluation, save configurations and raw evidence, and write up the trade-offs.
 
-Use the [study module](../../study/02-transformer-llm.md) to plan the lab and the [case study template](../case-study-template.md) to document the results.
+Use the [study module](../../study/02-transformer-llm/README.md) to plan the lab and the [case study template](../case-study-template.md) to document the results.

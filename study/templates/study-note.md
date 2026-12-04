@@ -11,6 +11,7 @@
 
 - Flusso dei dati, operazioni e differenze tra training e inference.
 - Implementazione da zero, riferimento con cui confrontarla, verifiche e risultati osservati.
+- Link al test della settimana, esito rispetto al criterio e percorso dell’evidenza.
 - Uso in produzione, trade-off di qualità, latenza, memoria e costi.
 - Domande aperte e risorse, in ordine di priorità.
 

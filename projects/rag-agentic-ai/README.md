@@ -16,4 +16,4 @@ Compare dense retrieval against hybrid retrieval with reranking using labeled qu
 - [ ] Run the retrieval comparison and inspect representative failures.
 - [ ] Add tracing and guardrail checks, then record results and limitations.
 
-See the [study module](../../study/06-rag-agentic-ai.md) and the [case study template](../case-study-template.md).
+See the [study module](../../study/06-rag-agentic-ai/README.md) and the [case study template](../case-study-template.md).

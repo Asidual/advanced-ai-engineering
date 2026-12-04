@@ -1,12 +1,18 @@
-# 05 — Distributed Systems, MLOps e Backend
+# Capitolo 05 · Distributed Systems, MLOps e Backend
 
-[Torna alla roadmap](README.md) · [Avanzamento](progress.md)
+[Roadmap](../README.md) · [Registro](../progress.md) · [Test di verifica](tests.md) · [Domande da colloquio](interview.md)
+
+| Settimana | Argomento | Verifica |
+| --- | --- | --- |
+| 17 | [Backend avanzato](#settimana-17) | [Test 17](tests.md#test-17) |
+| 18 | [Distributed systems](#settimana-18) | [Test 18](tests.md#test-18) |
+| 19 | [MLOps e LLMOps](#settimana-19) | [Test 19](tests.md#test-19) |
 
 <a name="settimana-17"></a>
 
 ## Settimana 17 — Backend avanzato
 
-**Studia**
+**Argomenti**
 
 GIL, threading, multiprocessing, asyncio, ASGI, FastAPI, REST/gRPC/WebSocket, pooling, caching, backpressure, testing.
 
@@ -18,17 +24,22 @@ Implementa API streaming con timeout, cancellation e limite di concorrenza.
 
 How do you handle backpressure in a streaming API?
 
-**Materiali di riferimento**
+**Fonti essenziali**
 
 - [Python asyncio](https://docs.python.org/3/library/asyncio.html)
+
+**Approfondimenti**
+
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [gRPC](https://grpc.io/docs/)
+
+[Apri il test della settimana 17](tests.md#test-17).
 
 <a name="settimana-18"></a>
 
 ## Settimana 18 — Distributed systems
 
-**Studia**
+**Argomenti**
 
 Kafka, RabbitMQ, Service Bus, replica, sharding, CAP, consistenza, retry, idempotency, circuit breaker, DDP/FSDP/ZeRO, tensor/pipeline/expert parallelism.
 
@@ -40,17 +51,22 @@ Disegna servizio distribuito con failure modes; simula retry e duplicati.
 
 How do you scale GPU inference under bursty traffic?
 
-**Materiali di riferimento**
+**Fonti essenziali**
+
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/)
+
+**Approfondimenti**
 
 - [Kafka documentation](https://kafka.apache.org/documentation/)
-- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/)
 - [PyTorch distributed](https://pytorch.org/docs/stable/distributed.html)
+
+[Apri il test della settimana 18](tests.md#test-18).
 
 <a name="settimana-19"></a>
 
 ## Settimana 19 — MLOps e LLMOps
 
-**Studia**
+**Argomenti**
 
 Docker, Kubernetes, GPU scheduling, IaC, CI/CD, model registry, MLflow, versioning, canary, OpenTelemetry, drift, cost.
 
@@ -62,11 +78,16 @@ Containerizza il servizio; aggiungi tracing, test di carico e rollback documenta
 
 How would you monitor and safely roll out a model update?
 
-**Materiali di riferimento**
+**Fonti essenziali**
+
+- [OpenTelemetry](https://opentelemetry.io/docs/)
+
+**Approfondimenti**
 
 - [Kubernetes](https://kubernetes.io/docs/)
 - [MLflow](https://mlflow.org/docs/latest/)
-- [OpenTelemetry](https://opentelemetry.io/docs/)
+
+[Apri il test della settimana 19](tests.md#test-19).
 
 ## Deliverable e verifica
 
